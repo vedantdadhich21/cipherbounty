@@ -11,7 +11,9 @@ computes payouts homomorphically and only the researcher can decrypt their own p
 > and verified end-to-end live (encrypted program creation, confidential funding, HIGH settlement of
 > 2,000 cUSDC, escrow-capped Critical settlement of 1,500 cUSDC, ACL-denied observer decryption, double-settle
 > revert, and 6,000 cUSDC refund reconciliation). See [`REPORT.md`](./REPORT.md) §9 for the live evidence and
-> transaction hashes. Frontend: [`cipherbounty-ui`](https://github.com/vedantdadhich21/cipherbounty-ui).
+> transaction hashes. Frontend: [`cipherbounty-ui`](https://github.com/vedantdadhich21/cipherbounty-ui) ·
+> live app: <https://vedantdadhich21.github.io/cipherbounty-ui/> · source verified on
+> [Sourcify](https://sourcify.dev/server/repo-ui/97/0xcD68922D229C2222ef872233FED7675F1cf593B3).
 
 ---
 
